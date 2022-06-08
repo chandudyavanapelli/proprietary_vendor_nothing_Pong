@@ -1788,7 +1788,6 @@ PRODUCT_PACKAGES += \
     init.qti.media \
     init.qti.qcv \
     init.qti.write \
-    irsc_util \
     ks \
     loadalgo \
     loc_launcher \
