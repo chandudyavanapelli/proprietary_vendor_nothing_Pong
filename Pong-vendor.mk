@@ -1339,7 +1339,6 @@ PRODUCT_PACKAGES += \
     libvideoml \
     libvideotxr \
     libvideoutils \
-    libvmmem \
     libvppclient \
     libvppcommon \
     libvpphcp \
