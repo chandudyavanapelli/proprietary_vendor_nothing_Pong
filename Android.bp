@@ -15727,6 +15727,45 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libqtiidentitycredential",
+    owner: "nothing",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqtiidentitycredential.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libbase",
+                "libutils",
+                "libqcbor",
+                "libhardware",
+                "libkeymasterdeviceutils",
+                "libkeymasterutils",
+                "libhidlbase",
+                "libcrypto",
+                "libQSEEComAPI",
+                "libbinder_ndk",
+                "libkeymasterprovision",
+                "android.hardware.identity-V3-ndk",
+                "android.hardware.keymaster-V3-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libqtikeymaster4",
     owner: "nothing",
     strip: {
@@ -26606,6 +26645,15 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
+    name: "manifest_lahaina_identity.xml",
+    owner: "nothing",
+    src: "proprietary/vendor/etc/vintf/manifest/manifest_lahaina_identity.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
     name: "qtiradio-saidl.xml",
     owner: "nothing",
     src: "proprietary/vendor/etc/vintf/manifest/qtiradio-saidl.xml",
@@ -27312,6 +27360,46 @@ cc_prebuilt_binary {
                 "android.hardware.gnss@2.1",
                 "android.hardware.gnss-V1-ndk",
                 "android.hardware.gnss-aidl-impl-qti",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.identity-service-qti",
+    owner: "nothing",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/android.hardware.identity-service-qti",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libbase",
+                "libutils",
+                "libhardware",
+                "libqcbor",
+                "libkeymasterdeviceutils",
+                "libkeymasterutils",
+                "libhidlbase",
+                "libcrypto",
+                "libQSEEComAPI",
+                "libbinder_ndk",
+                "libqtiidentitycredential",
+                "android.hardware.identity-V3-ndk",
+                "android.hardware.keymaster-V3-ndk",
                 "libc++",
                 "libc",
                 "libm",
