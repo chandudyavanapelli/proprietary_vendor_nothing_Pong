@@ -49,125 +49,9 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Pong/proprietary/vendor/etc/advance_thermal_mitigation/nt_boost_adjuster.xml:$(TARGET_COPY_OUT_VENDOR)/etc/advance_thermal_mitigation/nt_boost_adjuster.xml \
     vendor/nothing/Pong/proprietary/vendor/etc/apdr.conf:$(TARGET_COPY_OUT_VENDOR)/etc/apdr.conf \
     vendor/nothing/Pong/proprietary/vendor/etc/batching.conf:$(TARGET_COPY_OUT_VENDOR)/etc/batching.conf \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/CFR_para4_Nothing_M_v100-8_AI.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para4_Nothing_M_v100-8_AI.bin \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/CFR_para4_Nothing_UW_v101-5_AI.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para4_Nothing_UW_v101-5_AI.bin \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/arc_ghz_data1.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/arc_ghz_data1.bin \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/arc_ghz_data2.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/arc_ghz_data2.bin \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/arc_ghz_data3.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/arc_ghz_data3.bin \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/camerainfo.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/camerainfo.xml \
     vendor/nothing/Pong/proprietary/vendor/etc/camera/camxoverridesettings.txt:$(TARGET_COPY_OUT_VENDOR)/etc/camera/camxoverridesettings.txt \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/decision.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/decision.json \
     vendor/nothing/Pong/proprietary/vendor/etc/camera/default_params.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/default_params.xml \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/aifeiertieta/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/aifeiertieta/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/aifeiertieta/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/aifeiertieta/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/aifeiertieta/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/aifeiertieta/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/aifeiertieta/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/boli/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/boli/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/boli/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/boli/hsl.vert:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/hsl.vert \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/boli/len.frag:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/len.frag \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/boli/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilin/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilin/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilin/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilin/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilin/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilin/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilin/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilinheibai/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilinheibai/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilinheibai/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilinheibai/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilinheibai/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilinheibai/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/feilinheibai/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupian/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupian/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupian/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupian/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupian/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupian/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupian/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupianV2/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupianV2/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupianV2/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupianV2/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupianV2/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupianV2/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/fupianV2/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/heibaidianying/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/heibaidianying/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/heibaidianying/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/heibaidianying/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/heibaidianying/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/heibaidianying/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/heibaidianying/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/lengdiao/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/lengdiao/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/lengdiao/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/lengdiao/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/lengdiao/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/lengdiao/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/lengdiao/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/meishi/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/meishi/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/meishi/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/meishi/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/meishi/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/meishi/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/meishi/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/nuandiao/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/nuandiao/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/nuandiao/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/nuandiao/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/nuandiao/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/nuandiao/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/nuandiao/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/stretch/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/stretch/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/stretch/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/stretch/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/stretch/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/stretch/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/stretch/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/yinyan/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/yinyan/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/yinyan/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/yinyan/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/yinyan/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/yinyan/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/yinyan/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhengpian/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhengpian/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhengpian/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhengpian/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhengpian/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhengpian/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhengpian/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhigan/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhigan/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhigan/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhigan/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhigan/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhigan/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/zhigan/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/params.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/ziran/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/config.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/ziran/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/ziran/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/effect_content.json \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/ziran/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/filter.png \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/ziran/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/filter_effect3.fs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/ziran/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/filter_effect3.vs \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/filter/ziran/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/params.json \
     vendor/nothing/Pong/proprietary/vendor/etc/camera/morphoVideoEIS.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/morphoVideoEIS.bin \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/morpho_raw_deep_denoise_tuning_params.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/morpho_raw_deep_denoise_tuning_params.xml \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/nothing_node.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/nothing_node.bin \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/nothing_noise_stat.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/nothing_noise_stat.bin \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/nothing_pipeline.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/nothing_pipeline.bin \
-    vendor/nothing/Pong/proprietary/vendor/etc/camera/ntcamoverridesettings.txt:$(TARGET_COPY_OUT_VENDOR)/etc/camera/ntcamoverridesettings.txt \
     vendor/nothing/Pong/proprietary/vendor/etc/charger_fw_fstab.qti:$(TARGET_COPY_OUT_VENDOR)/etc/charger_fw_fstab.qti \
     vendor/nothing/Pong/proprietary/vendor/etc/cne/mwqem.conf:$(TARGET_COPY_OUT_VENDOR)/etc/cne/mwqem.conf \
     vendor/nothing/Pong/proprietary/vendor/etc/cne/profileMwqem.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/profileMwqem.xml \
@@ -261,7 +145,6 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Pong/proprietary/vendor/etc/init/trusteduilistener.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trusteduilistener.rc \
     vendor/nothing/Pong/proprietary/vendor/etc/init/vendor.display.color@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.display.color@1.0-service.rc \
     vendor/nothing/Pong/proprietary/vendor/etc/init/vendor.dpmd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dpmd.rc \
-    vendor/nothing/Pong/proprietary/vendor/etc/init/vendor.noth.hardware.camera-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.noth.hardware.camera-service.rc \
     vendor/nothing/Pong/proprietary/vendor/etc/init/vendor.noth.hardware.charge-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.noth.hardware.charge-service.rc \
     vendor/nothing/Pong/proprietary/vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.adsprpc-guestos-service.rc \
     vendor/nothing/Pong/proprietary/vendor/etc/init/vendor.qti.camera.provider@2.7-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider@2.7-service_64.rc \
@@ -493,8 +376,6 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Pong/proprietary/vendor/firmware/CAMERA_ICP.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.elf \
     vendor/nothing/Pong/proprietary/vendor/firmware/CAMERA_ICP.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.mbn \
     vendor/nothing/Pong/proprietary/vendor/firmware/CAMERA_ICP.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.mdt \
-    vendor/nothing/Pong/proprietary/vendor/firmware/CAMERA_ICP_170.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_170.elf \
-    vendor/nothing/Pong/proprietary/vendor/firmware/CAMERA_ICP_480.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_480.elf \
     vendor/nothing/Pong/proprietary/vendor/firmware/a610_zap.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/a610_zap.b00 \
     vendor/nothing/Pong/proprietary/vendor/firmware/a610_zap.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/a610_zap.b01 \
     vendor/nothing/Pong/proprietary/vendor/firmware/a610_zap.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/a610_zap.b02 \
@@ -631,19 +512,6 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.agenda_qtech_imx890_wide.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.agenda_qtech_imx890_wide.bin \
     vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.agenda_qtech_s5kjn1_uw.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.agenda_qtech_s5kjn1_uw.bin \
     vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.default.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.default.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.fillmore_default.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.fillmore_default.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.fillmore_qtech_imx766.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.fillmore_qtech_imx766.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.fillmore_sunny_imx686.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.fillmore_sunny_imx686.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.fillmore_sunny_s5k3m5.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.fillmore_sunny_s5k3m5.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.fillmore_sunny_s5kjd1sp.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.fillmore_sunny_s5kjd1sp.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.fillmore_truly_s5kjd1sp.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.fillmore_truly_s5kjd1sp.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.qtech_imx766.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.qtech_imx766.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.semco_imx363.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.semco_imx363.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.sunny_imx686.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.sunny_imx686.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.sunny_s5k3m5.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.sunny_s5k3m5.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.sunny_s5kjd1sp.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.sunny_s5kjd1sp.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.truly_imx563.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.truly_imx563.bin \
-    vendor/nothing/Pong/proprietary/vendor/lib64/camera/com.qti.tuned.truly_s5kjd1sp.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.truly_s5kjd1sp.bin \
     vendor/nothing/Pong/proprietary/vendor/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.bin \
     vendor/nothing/Pong/proprietary/vendor/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreviewlite.bin \
     vendor/nothing/Pong/proprietary/vendor/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.bin \
@@ -656,56 +524,9 @@ PRODUCT_PACKAGES += \
     com.qti.eeprom.agenda_qtech_p24c128e_s5kjn1_eeprom \
     com.qti.eeprom.agenda_qtech_p24c128f_imx890_eeprom \
     com.qti.eeprom.agenda_qtech_p24c64f_imx615_eeprom \
-    com.qti.eeprom.gt24p128c2csli_imx766 \
-    com.qti.eeprom.irs2381c_polar \
-    com.qti.eeprom.truly_cmb433 \
-    com.qti.flash.lm3644 \
-    com.qti.ois.bu63169gwz \
     com.qti.sensor.agenda_qtech_imx615_front \
     com.qti.sensor.agenda_qtech_imx890_wide \
     com.qti.sensor.agenda_qtech_s5kjn1_uw \
-    com.qti.sensor.fillmore_imx686 \
-    com.qti.sensor.imx318 \
-    com.qti.sensor.imx334 \
-    com.qti.sensor.imx362 \
-    com.qti.sensor.imx363 \
-    com.qti.sensor.imx376 \
-    com.qti.sensor.imx386 \
-    com.qti.sensor.imx476 \
-    com.qti.sensor.imx481 \
-    com.qti.sensor.imx519 \
-    com.qti.sensor.imx563 \
-    com.qti.sensor.imx576 \
-    com.qti.sensor.imx577 \
-    com.qti.sensor.imx586 \
-    com.qti.sensor.imx588 \
-    com.qti.sensor.imx686 \
-    com.qti.sensor.imx766 \
-    com.qti.sensor.max7366_6dof \
-    com.qti.sensor.max7366_eyetrack \
-    com.qti.sensor.max7366_ov6211 \
-    com.qti.sensor.max7366_ov9282 \
-    com.qti.sensor.ov12a10 \
-    com.qti.sensor.ov12a10_front \
-    com.qti.sensor.ov13855 \
-    com.qti.sensor.ov13880 \
-    com.qti.sensor.ov6211_master \
-    com.qti.sensor.ov6211_slave \
-    com.qti.sensor.ov7251 \
-    com.qti.sensor.ov8856 \
-    com.qti.sensor.ov8856_master \
-    com.qti.sensor.ov8856_slave \
-    com.qti.sensor.ov9282_master \
-    com.qti.sensor.ov9282_slave \
-    com.qti.sensor.s5k2l7 \
-    com.qti.sensor.s5k2x5sp \
-    com.qti.sensor.s5k33dxx \
-    com.qti.sensor.s5k3m5 \
-    com.qti.sensor.s5k3p9 \
-    com.qti.sensor.s5k4h7 \
-    com.qti.sensor.s5k5e9yu05 \
-    com.qti.sensor.s5k5e9yx04 \
-    com.qti.sensor.s5kjd1sp \
     com.arcsoft.node.hdr \
     com.arcsoft.node.picauto \
     com.arcsoft.node.smooth_transition \
@@ -714,7 +535,6 @@ PRODUCT_PACKAGES += \
     com.morpho.node.previeweis \
     com.morpho.node.videoeis \
     com.nothing.node.motion \
-    com.qti.camx.chiiqutils \
     com.qti.eisv2 \
     com.qti.eisv3 \
     com.qti.hvx.addconstant \
@@ -778,51 +598,13 @@ PRODUCT_PACKAGES += \
     com.qtistatic.stats.af \
     com.qtistatic.stats.awb \
     com.qtistatic.stats.pdlib \
-    libdepthmapwrapper \
-    libdepthmapwrapper_secure \
-    com.nothing.node.aimoon \
-    com.nothing.node.aisr \
-    com.nothing.node.b2y \
-    com.nothing.node.beauty \
-    com.nothing.node.bokehhdr \
-    com.nothing.node.cfr \
-    com.nothing.node.darkvision \
-    com.nothing.node.dehaze \
-    com.nothing.node.dmp \
-    com.nothing.node.filter \
-    com.nothing.node.frmselect \
-    com.nothing.node.frt \
-    com.nothing.node.jpeg \
-    com.nothing.node.jpegr \
-    com.nothing.node.ldc \
-    com.nothing.node.memcpy \
-    com.nothing.node.mmf \
-    com.nothing.node.motioncapture \
-    com.nothing.node.p2y \
-    com.nothing.node.portrait \
-    com.nothing.node.rawhdr \
-    com.nothing.node.rawhdrfront \
-    com.nothing.node.rawsr \
-    com.nothing.node.supernight \
-    com.nothing.node.superportraitnight \
-    com.nothing.node.turbonight \
-    com.nothing.node.turbonightfront \
-    com.nothing.node.watermark \
-    com.nothing.node.y2y \
-    com.nothing.node.yuvhdr \
     camx.device@3.2-impl \
     camx.device@3.3-impl \
-    camx.device@3.4-ext-impl \
     camx.device@3.4-impl \
-    camx.device@3.5-ext-impl \
     camx.device@3.5-impl \
-    camx.device@3.6-ext-impl \
     camx.device@3.6-impl \
     camx.device@3.7-impl \
-    camx.provider@2.4-external \
-    camx.provider@2.4-impl \
     camx.provider@2.4-legacy \
-    camx.provider@2.5-external \
     camx.provider@2.5-legacy \
     camx.provider@2.6-legacy \
     camx.provider@2.7-legacy \
@@ -833,18 +615,12 @@ PRODUCT_PACKAGES += \
     com.qti.feature2.frameselect \
     com.qti.feature2.fusion \
     com.qti.feature2.generic \
-    com.qti.feature2.gs.cedros \
-    com.qti.feature2.gs.fillmore \
-    com.qti.feature2.gs.sdm865 \
-    com.qti.feature2.gs.sm8350 \
     com.qti.feature2.gs.sm8450 \
     com.qti.feature2.hdr \
     com.qti.feature2.mcreprocrt \
     com.qti.feature2.memcpy \
-    com.qti.feature2.mfsr.netrani \
     com.qti.feature2.mfsr.sm8450 \
     com.qti.feature2.mfsr \
-    com.qti.feature2.ml.fillmore \
     com.qti.feature2.ml \
     com.qti.feature2.mux \
     com.qti.feature2.qcfa \
@@ -858,13 +634,11 @@ PRODUCT_PACKAGES += \
     com.qti.feature2.swmf \
     com.qti.qseeaon \
     com.qti.qseeutils \
-    com.qti.settings.fillmore \
     com.qti.settings.sm8450 \
     com.qti.stats.common \
     com.qualcomm.mcx.distortionmapper \
     com.qualcomm.mcx.linearmapper \
     com.qualcomm.mcx.policy.mfl \
-    com.qualcomm.mcx.policy.xr \
     com.qualcomm.qti.dpm.api@1.0_vendor \
     com.qualcomm.qti.imscmservice@1.0 \
     com.qualcomm.qti.imscmservice@2.0 \
@@ -920,15 +694,12 @@ PRODUCT_PACKAGES += \
     lib-rtpcore \
     lib-rtpsl \
     libCB \
-    libFace3DTA \
-    libFace3D_hlos \
     libFileMux_proprietary \
     libGPQTEEC_vendor \
     libGPTEE_vendor \
     libGPreqcancel \
     libGPreqcancel_svc \
     libOpenCL \
-    libQ6MSFR_manager_stub \
     libQSEEComAPI \
     libQTEEConnector_listener \
     libQTEEConnector_vendor \
@@ -951,37 +722,13 @@ PRODUCT_PACKAGES += \
     libadsp_default_listener \
     libadsprpc \
     libaidenoiser \
-    libaidenoiserv2 \
-    libalCFR \
-    libarcsoft_ai_moon \
-    libarcsoft_aiscenedetection \
     libarcsoft_base_utils \
-    libarcsoft_beautyshot \
-    libarcsoft_dark_vision_raw \
-    libarcsoft_dehaze \
     libarcsoft_dual_sat \
     libarcsoft_dual_zoomtranslator \
-    libarcsoft_dualcam_refocus_image \
-    libarcsoft_dualcam_refocus_preview \
-    libarcsoft_dualcam_refocus_video \
-    libarcsoft_facialrestoration \
     libarcsoft_hdr_detection \
     libarcsoft_high_dynamic_range \
-    libarcsoft_lensstaindetection \
     libarcsoft_mcxmflpolicy \
-    libarcsoft_native_hdrbokeh_engine \
     libarcsoft_night_video \
-    libarcsoft_panorama \
-    libarcsoft_portrait_distortion_correction \
-    libarcsoft_portrait_super_night_raw \
-    libarcsoft_qnnhtp \
-    libarcsoft_singlecam_bokeh \
-    libarcsoft_super_night_raw \
-    libarcsoft_t_hdr_raw \
-    libarcsoft_t_hdr_raw_front \
-    libarcsoft_tfp_grf \
-    libarcsoft_turbo_fusion_raw_portrait_super_night \
-    libarcsoft_turbo_fusion_raw_super_night \
     libaudio_log_utils \
     libbacklight-calib \
     libbatching \
@@ -992,7 +739,6 @@ PRODUCT_PACKAGES += \
     libbt-hidlclient \
     libbtnv \
     libcacertclient \
-    libcamera_nn_stub \
     libcamerapostproc \
     libcamxcommonutils \
     libcamxexternalformatutils \
@@ -1028,7 +774,6 @@ PRODUCT_PACKAGES += \
     libcvp2_1 \
     libcvpcpuRev_skel \
     libdataitems \
-    libdepthcomputation \
     libdiag \
     libdiagjni \
     libdigital-dimming \
@@ -1048,14 +793,12 @@ PRODUCT_PACKAGES += \
     libdualcam_video_optical_zoom \
     libeai_fixed \
     libeai_float \
-    libeepromcutter \
     libembmsservice \
     libengineplugin \
     libesepmconfig \
     libesesbprovision \
     libeva \
     libeva_util \
-    libface3d_dev \
     libfastcrc \
     libfastcvdsp_stub \
     libfastcvopt \
@@ -1078,7 +821,6 @@ PRODUCT_PACKAGES += \
     libhdrdynamic \
     libhdrdynamicootf \
     libhme \
-    libhyperzoom.arcsoft \
     libidl \
     libipebpsstriping \
     libipebpsstriping170 \
@@ -1134,16 +876,12 @@ PRODUCT_PACKAGES += \
     libmmcamera_lscv35 \
     libmmcamera_lut2d \
     libmmcamera_mfnr \
-    libmmcamera_mfnr_t4 \
     libmmcamera_pdpc \
     libmmosal_vendor \
     libmmrtpdecoder_vendor \
     libmmrtpencoder_vendor \
     libmorpho_MotionSensor \
-    libmorpho_RapidEffect \
-    libmorpho_RawDeepDenoise \
     libmorpho_video_stabilizer \
-    libmouth_mask_detection.arcsoft \
     libmpbase \
     libnanopb \
     libnative-api \
@@ -1160,27 +898,10 @@ PRODUCT_PACKAGES += \
     libnetmgrportutils \
     libnetmgrxfrmutils \
     libnlnetmgr \
-    libnoteengine \
-    libntcamallocator \
-    libntcamcommonutils \
-    libntcamcore \
-    libntcamera2ndk_vendor_v1 \
-    libntcamextened \
-    libntcamimage_io \
-    libntcammetadata \
-    libntcampipepb \
-    libntcamselector \
-    libntcamskia \
-    libntcamthread \
-    libntcamultrahdr \
-    libntcamyuv \
-    libntf \
-    libntofflinepostproc \
     liboemaids_vendor \
     libomp \
     libopencv \
     libopencv3a \
-    libopenvx \
     libopestriping \
     libops \
     libos \
@@ -1242,7 +963,6 @@ PRODUCT_PACKAGES += \
     libqdpr \
     libqisl \
     libqll \
-    libqll10 \
     libqllengine \
     libqmi \
     libqmi_cci \
@@ -1278,7 +998,6 @@ PRODUCT_PACKAGES += \
     libril-qc-ltedirectdisc \
     libril-qc-radioconfig \
     librilqmimiscservices \
-    librmsclib1 \
     librpmb \
     libscveCommon \
     libscveCommon_stub \
@@ -1312,13 +1031,11 @@ PRODUCT_PACKAGES += \
     libsoc_helper \
     libsoc_helper_jni \
     libspcom \
-    libspectre \
     libspl \
     libssc \
     libssc_default_listener \
     libssd \
     libsubsystem_control \
-    libsuperresolution_raw.arcsoft \
     libswregistrationalgo \
     libsynergy_loc_api \
     libsynx \
@@ -1401,8 +1118,6 @@ PRODUCT_PACKAGES += \
     vendor.libdpmframework \
     vendor.libdpmtcm \
     vendor.libmwqemiptablemgr \
-    vendor.noth.hardware.camera-V1-ndk_platform \
-    vendor.noth.hardware.camera-service-impl \
     vendor.qti.data.factory@2.0 \
     vendor.qti.data.factory@2.1 \
     vendor.qti.data.factory@2.2 \
@@ -1721,7 +1436,6 @@ PRODUCT_PACKAGES += \
     dataconnection-saidl.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
     qtiradio-saidl.xml \
-    vendor.noth.hardware.camera-service.xml \
     vendor.noth.hardware.charge-service.xml \
     vendor.qti.diag.hal.service.xml \
     vendor.qti.gnss-service.xml \
@@ -1757,7 +1471,6 @@ PRODUCT_PACKAGES += \
     qconfigservice \
     qcrilNrd \
     vendor.display.color@1.0-service \
-    vendor.noth.hardware.camera-service \
     vendor.noth.hardware.charge-service \
     vendor.qti.camera.provider@2.7-service_64 \
     vendor.qti.esepowermanager@1.1-service \
