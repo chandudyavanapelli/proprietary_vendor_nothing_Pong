@@ -83,3 +83,5 @@ getegid: 1
 getgroups: 1
 sched_setaffinity: 1
 sched_getaffinity: 1
+getppid: 1
+uname: 1
